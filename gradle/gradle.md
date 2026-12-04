@@ -1,5 +1,9 @@
 #  Gradle
 
+
+.\gradlew.bat :dssvue-install-windows:run --include-build C:/project/hec-isocline --init-script .gradle/local-launcher.init.gradle
+
+
 ## 
 
 ```  
